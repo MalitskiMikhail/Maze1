@@ -1,0 +1,46 @@
+/* MazeGame.css */
+
+.maze-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: sans-serif;
+}
+
+.maze-grid {
+    /* Настраиваем сетку с помощью CSS Grid */
+    display: grid;
+    /* Используем переменные, переданные из React */
+    grid-template-columns: repeat(var(--maze-cols), 20px);
+    grid-template-rows: repeat(var(--maze-rows), 20px);
+    border: 3px solid #333;
+}
+
+.cell {
+    width: 20px;
+    height: 20px;
+    box-sizing: border-box;
+}
+
+.wall {
+    background-color: #333; /* Стены */
+}
+
+.path {
+    background-color: #fff; /* Путь */
+}
+
+.finish {
+    /* Финишная клетка */
+    background-color: #28a745; /* Зеленый */
+}
+
+.player {
+    /* Игрок - красный кружок */
+    background-color: red;
+    border-radius: 50%;
+    border: 1px solid #000;
+    /* Убедимся, что игрок виден поверх фона */
+    z-index: 1;
+    position: relative;
+}
